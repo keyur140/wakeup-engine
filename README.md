@@ -30,6 +30,8 @@ It runs three preregistered studies, all on a computer, with free data and free 
 | 2. Forward test | For 20 open problems in antibiotic resistance, which forgotten pre-1990 papers might help? | A shortlist of candidates per problem |
 | 3. Blind AI panel | Do three different AI judges, who don't know which papers the engine picked, rate the engine's picks higher than random old papers? | Rating difference, hit counts, judge agreement |
 
+> 📖 **Guide pages:** [Home](docs/wiki/Home.md) · [How to run](docs/wiki/How-to-run.md) · [Methods](docs/wiki/Methods.md) · [Results so far](docs/wiki/Results-so-far.md) · [Safeguards](docs/wiki/Safeguards-and-integrity.md) · [Data and files](docs/wiki/Data-and-files.md) · [How to cite](docs/wiki/How-to-cite.md)
+
 ## How it works (one picture)
 
 ```mermaid
