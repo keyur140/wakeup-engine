@@ -10,6 +10,7 @@ ORCID: https://orcid.org/0009-0008-5261-043X
 
 ![status](https://img.shields.io/badge/status-registered%2C%20confirmatory%20run%20next-blue)
 [![OSF](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2FH948R-blue)](https://doi.org/10.17605/OSF.IO/H948R)
+[![Files](https://img.shields.io/badge/all%20files-10.17605%2FOSF.IO%2FQN7F3-teal)](https://doi.org/10.17605/OSF.IO/QN7F3)
 ![cost](https://img.shields.io/badge/cost-%240-brightgreen)
 ![tests](https://img.shields.io/badge/tests-22%20passed-brightgreen)
 ![self-checks](https://img.shields.io/badge/self--checks-11%2F11-brightgreen)
@@ -162,6 +163,8 @@ different families as the provider offers (v0.2 uses two families for three judg
 ## Preregistration (OSF)
 
 **Status: registered on OSF on 2026-11-27** - https://osf.io/h948r/ (DOI [10.17605/OSF.IO/H948R](https://doi.org/10.17605/OSF.IO/H948R)).
+Every file of the study (code, data cache, all runs, reports, zips) is also deposited unzipped on OSF: https://osf.io/qn7f3/ (DOI [10.17605/OSF.IO/QN7F3](https://doi.org/10.17605/OSF.IO/QN7F3), 2,734 files, each listed with its SHA-256).
+Research paper (version 2, 2026-12-10): [docs/preprint/WakeUpEngine_Preprint_v2_2026-12-10.pdf](docs/preprint/WakeUpEngine_Preprint_v2_2026-12-10.pdf).
 Freeze 2026-11-27T15:13:50Z, bundle SHA-256 `508bdc28f784e952aabe07a1e628b24bfa6c2f4695e94a103f6e7761313b9a18` (28 files).
 One confirmatory item (W1993374508) was excluded before registration (ISSUES I21, DECISIONS D20). Two supporting
 files were archived empty on OSF (ISSUES I22); corrected copies are in `prereg/`. Details: `OSF_REGISTRATION.md`.
@@ -266,6 +269,7 @@ Science, Brunel University London, UK; (2) Independent researcher.
 Conducted independently; not an official Brunel University London project.
 
 OSF preregistration: https://doi.org/10.17605/OSF.IO/H948R
+All study files (OSF deposit): https://doi.org/10.17605/OSF.IO/QN7F3
 
 Machine-readable citation: `CITATION.cff`.
 
