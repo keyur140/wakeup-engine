@@ -13,6 +13,7 @@ This page lets anyone check or rebuild this study years from now, without contac
 | Preregistration | https://osf.io/h948r/ · DOI 10.17605/OSF.IO/H948R | freeze bundle `508bdc28f784e952aabe07a1e628b24bfa6c2f4695e94a103f6e7761313b9a18` |
 | Every file, unzipped (permanent copy) | https://osf.io/qn7f3/ · DOI 10.17605/OSF.IO/QN7F3 | `MANIFEST_SHA256.txt` inside the deposit |
 | Code | https://github.com/keyur140/wakeup-engine | `MANIFEST_SHA256.txt` in this repo |
+| Software archive | Zenodo record of each GitHub release (DOI shown on the release's Zenodo page); metadata in `.zenodo.json` and `CITATION.cff` | — |
 | Frozen release zip | `wakeup-engine-v0.2.0-frozen-2026-11-27.zip` (in the OSF deposit) | `709f653db6092e1b3ed8b4b9d87ddab3abade4577903c62b9a2599ee28cde5f3` |
 
 ## 2. Exact software

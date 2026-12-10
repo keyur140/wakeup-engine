@@ -1,0 +1,40 @@
+{
+  "title": "Wake-up Engine: finding forgotten science that already solves today's problems",
+  "upload_type": "software",
+  "version": "0.2.0",
+  "description": "<p>Open, $0 and fully computational research software for a preregistered test of whether AI can deliberately find science's 'sleeping beauties' (papers ignored for decades, then suddenly vital) before they wake up. It uses OpenAlex data, keyword and meaning search, and open-weight language models.</p><p>Preregistration: https://doi.org/10.17605/OSF.IO/H948R. Every study file, unzipped: https://doi.org/10.17605/OSF.IO/QN7F3. Frozen study bundle SHA-256: 508bdc28f784e952aabe07a1e628b24bfa6c2f4695e94a103f6e7761313b9a18. How to reproduce: REPRODUCE.md.</p><p>Conducted independently; not an official Brunel University London project.</p><p>Use of AI assistance: an AI assistant (Claude, by Anthropic) helped draft text, write and test code, and prepare documents. The research idea, the study design and every key decision were made by the author, who reviewed all outputs and takes full responsibility for the work.</p>",
+  "creators": [
+    {
+      "name": "PATEL, KEYUR SHAILESHKUMAR",
+      "orcid": "0009-0008-5261-043X",
+      "affiliation": "MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; Independent researcher"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "sleeping beauties",
+    "delayed recognition",
+    "literature-based discovery",
+    "large language models",
+    "preregistration",
+    "antibiotic resistance",
+    "OpenAlex",
+    "metascience",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/H948R",
+      "relation": "isDocumentedBy",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/QN7F3",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Conducted independently; not an official Brunel University London project. Code: MIT. Documents, reports and data outputs: CC BY 4.0. OpenAlex metadata: CC0."
+}
