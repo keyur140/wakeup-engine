@@ -22,3 +22,6 @@ identifiers:
   - type: doi
     value: "10.17605/OSF.IO/H948R"
     description: "OSF preregistration of the study"
+  - type: doi
+    value: "10.17605/OSF.IO/QN7F3"
+    description: "OSF deposit of all study files (code, data, runs, reports)"

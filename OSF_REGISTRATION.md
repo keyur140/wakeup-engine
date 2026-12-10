@@ -13,6 +13,7 @@
 | Freeze | 2026-11-27T15:13:50Z, bundle SHA-256 `508bdc28f784e952aabe07a1e628b24bfa6c2f4695e94a103f6e7761313b9a18` (28 files) |
 | Code at registration | commit `ec27533bf714ee12746e1c8e46ffab32348f6dc1` of this repository |
 | Release zip at registration | `wakeup-engine-v0.2.0-frozen-2026-11-27.zip`, SHA-256 `709f653db6092e1b3ed8b4b9d87ddab3abade4577903c62b9a2599ee28cde5f3` |
+| Full file deposit | https://osf.io/qn7f3/ · DOI [10.17605/OSF.IO/QN7F3](https://doi.org/10.17605/OSF.IO/QN7F3) (2,734 files unzipped, including the full correct `OSF_form_answers.md`; public visitor check 2026-12-10: all hashes match, none empty) |
 | Exploratory run | `20261120T194454Z_explore_23274f`, manifest SHA-256 `11a60c777e92cd0f4a1cfb6d4ffb88fb52fa99f784602394de76cf6366270775` |
 
 ## How to cite the preregistration

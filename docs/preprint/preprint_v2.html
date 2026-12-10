@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Wake-up Engine Preprint</title>
+<style>
+:root{--blue:#257de0;--aqua:#00b894;--orange:#f47230;--yellow:#f2a600;--violet:#6a4ce2;--ink:#191919;--ink2:#555;--line:#e3e3e3;--soft-blue:#eaf2fd;--soft-aqua:#e3f6f1;--soft-orange:#fdeee6;--soft-violet:#efebfc}
+@page{size:A4;margin:16mm 15mm 18mm 15mm}
+body{font-family:"DejaVu Sans",Arial,sans-serif;color:var(--ink);font-size:10.3pt;line-height:1.45;margin:0;background:#fff}
+h1{font-size:21pt;line-height:1.2;margin:0 0 6px;color:var(--ink)}
+h2{font-size:14pt;margin:20px 0 8px;padding:5px 10px;border-left:6px solid var(--blue);background:var(--soft-blue);border-radius:0 6px 6px 0;page-break-after:avoid}
+h2.g{border-color:var(--aqua);background:var(--soft-aqua)} h2.o{border-color:var(--orange);background:var(--soft-orange)} h2.v{border-color:var(--violet);background:var(--soft-violet)}
+h3{font-size:11.5pt;margin:14px 0 5px;color:var(--blue);page-break-after:avoid}
+p{margin:5px 0 8px;text-align:justify}
+.band{background:linear-gradient(90deg,var(--blue),var(--violet) 55%,var(--aqua));height:8px;border-radius:4px;margin-bottom:14px}
+.kicker{font-size:9pt;letter-spacing:.08em;text-transform:uppercase;color:var(--violet);font-weight:bold;margin-bottom:4px}
+.author{font-size:11pt;font-weight:bold;margin-top:8px}
+.meta{font-size:9pt;color:var(--ink2);line-height:1.5}
+.pill{display:inline-block;padding:2px 9px;border-radius:10px;font-size:8.5pt;font-weight:bold;margin:6px 4px 0 0;color:#fff}
+.box{border-radius:8px;padding:10px 14px;margin:10px 0;page-break-inside:avoid}
+.box.blue{background:var(--soft-blue);border:1px solid #c5dcf7}.box.aqua{background:var(--soft-aqua);border:1px solid #b5e6da}.box.orange{background:var(--soft-orange);border:1px solid #f6cdb7}.box.violet{background:var(--soft-violet);border:1px solid #d6ccf6}
+.box h4{margin:0 0 5px;font-size:10.5pt}
+.box ul{margin:4px 0 2px 18px;padding:0}.box li{margin:2px 0}
+table{border-collapse:collapse;width:100%;font-size:8.8pt;margin:8px 0 10px;page-break-inside:avoid}
+th{background:var(--ink);color:#fff;text-align:left;padding:5px 6px;font-weight:bold}
+td{padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#f7f8fa}
+.num{text-align:right;white-space:nowrap}
+figure{margin:10px 0 12px;text-align:center;page-break-inside:avoid}
+figure img{width:88%;border:1px solid var(--line);border-radius:6px}
+figcaption{font-size:8.6pt;color:var(--ink2);text-align:left;margin:4px 6% 0}
+.stats{display:flex;gap:8px;margin:10px 0}
+.stat{flex:1;border-radius:8px;padding:8px 6px;text-align:center;color:#fff}
+.stat b{display:block;font-size:17pt;line-height:1.1}.stat span{font-size:8pt}
+.small{font-size:8.6pt;color:var(--ink2)}
+.ref p{font-size:8.8pt;text-align:left;margin:3px 0;padding-left:16px;text-indent:-16px}
+code{font-family:"DejaVu Sans Mono",monospace;font-size:8.4pt;background:#f2f2f2;padding:0 3px;border-radius:3px;word-break:break-all}
+.pb{page-break-before:always}
+svg text{font-family:"DejaVu Sans",Arial,sans-serif}
+.plain{background:#fff8e6;border:1px dashed #f2a600;border-radius:8px;padding:7px 12px;margin:8px 0 10px;font-size:9.6pt;page-break-inside:avoid}
+.gl dt{font-weight:bold;color:var(--blue);margin-top:5px}.gl dd{margin:0 0 4px 0;font-size:9.3pt}
+</style></head><body>
+
+<div class="band"></div>
+<div class="kicker">Preprint · Preregistered protocol with exploratory results · Version 2, 10 December 2026</div>
+<h1>Wake-up Engine: a preregistered, fully computational test of whether AI can deliberately wake science's "sleeping beauties"</h1>
+<div class="author">KEYUR SHAILESHKUMAR PATEL</div>
+<div class="meta">ORCID: https://orcid.org/0009-0008-5261-043X<br>
+(1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK<br>
+(2) Independent researcher<br>
+<i>Conducted independently; not an official Brunel University London project.</i></div>
+<div>
+<span class="pill" style="background:var(--blue)">OSF preregistered · doi:10.17605/OSF.IO/H948R</span>
+<span class="pill" style="background:var(--aqua)">$0 · open data · open models</span>
+<span class="pill" style="background:var(--violet)">SHA-256 fingerprinted</span>
+<span class="pill" style="background:var(--aqua)">All files on OSF · doi:10.17605/OSF.IO/QN7F3</span>
+<span class="pill" style="background:var(--orange)">Exploratory results only</span>
+</div>
+
+<div class="box violet">
+<h4>Key points</h4>
+<ul>
+<li>"Sleeping beauties" are papers ignored for years and then suddenly heavily cited. So far they have only been identified <b>after</b> they woke up.</li>
+<li>We built and preregistered an open, $0 engine (keyword search + meaning search + re-reading by an open-weights language model) and a protocol to test whether it can find them <b>before</b> they wake up.</li>
+<li>In the exploratory run (21 development sleeping beauties), the engine put the hidden paper in its top 10 of 1,000 candidates for <b>8 of 21</b> (38%), against 1% by chance. Plain hybrid search did the same (8 of 21), so the AI re-reading did <b>not</b> add top-10 hits on this sample.</li>
+<li>On 4 practice antibiotic-resistance problems, three blind AI judges rated the engine's forgotten pre-1990 picks higher than random controls (mean 3.10 vs 2.18 and 1.45 on a 1-5 scale).</li>
+<li>The confirmatory test (78 locked papers, 20 preregistered problems) has not been run. All hypotheses, thresholds, prompts and code were frozen on 2026-11-27 (bundle SHA-256 <code>508bdc28…9a18</code>) and registered on OSF the same day (https://doi.org/10.17605/OSF.IO/H948R). Every code, data, run and report file is deposited unzipped on OSF (https://doi.org/10.17605/OSF.IO/QN7F3).</li>
+</ul>
+</div>
+
+<h2>Abstract</h2>
+<p><b>Background.</b> Ke et al. (2015) showed that delayed-recognition papers ("sleeping beauties") are far more common than once thought, but every study so far finds them retrospectively, from citation curves. No system has been tested on whether it could have found them early.</p>
+<p><b>Methods.</b> From a seeded sample of 6,000 OpenAlex articles (1900-1985, at least 100 citations), we computed the Ke et al. beauty coefficient <i>B</i> and selected the top 100 sleeping beauties (slept at least 10 years, woke 1950-2018, <i>B</i> at least 50). A fixed SHA-256 rule split them into 21 development and 79 confirmatory items. For each item, an open-weights model summarised the open problems of the waking field from 20 abstracts published the year before the awakening; five methods then ranked the true paper among 999 same-field decoys. A forward test asks the engine to surface forgotten (25 or fewer citations) pre-1990 papers for open problems in antibiotic resistance, rated blind by three AI judges from a different model family. Every AI model had to pass a known-answer gate first.</p>
+<p><b>Exploratory results (development data only).</b> Engine hit@10 was 8/21 (38%; Wilson 95% CI 21-59%; chance 1%), equal to hybrid search (8/21; exact McNemar p = 0.75). Mean reciprocal rank was 0.254 for the engine and 0.197 for hybrid search. The engine model "recognised" 14/21 papers, and all 8 hits were among them, but hybrid search showed the same split (7 of its 8 hits), so recognised papers may simply be easier. On 4 practice problems, engine picks scored 3.10 vs 2.18 (same-pool random) and 1.45 (global random); judge agreement on applicability was alpha = 0.559. All 4 models passed the gate (AUC 0.66-0.87); 11/11 self-checks passed; total cost was $0.</p>
+<p><b>Status.</b> These are exploratory numbers. The confirmatory study is preregistered on OSF (https://doi.org/10.17605/OSF.IO/H948R, registered 2026-11-27) and frozen; its results will be reported whatever they show. All code, data, run logs and reports are openly deposited (https://doi.org/10.17605/OSF.IO/QN7F3).</p>
+<div class="plain"><b>In plain words:</b> Some important papers are ignored for decades. We built a free AI tool that tries to spot them early, tested it on 21 known cases, and locked the rules for a bigger, fair test before running it.</div>
+
+<h2 class="g">1. Why this matters</h2>
+<p>Science has many examples of work that waited decades for its moment. A tool that can match an old, overlooked method to a modern open problem would turn the unread literature into a resource. Until recently this could not be attempted on purpose: it requires reading old papers against every modern problem. Language models can now read abstracts at scale and judge whether an old method fits a new need. The open question is whether they actually do this, or only recognise famous papers they saw in training. This study is designed to tell those two apart.</p>
+<div class="plain"><b>In plain words:</b> If a computer can match old ideas to new problems, forgotten science becomes useful again. The hard part is proving the AI is thinking, not just remembering famous papers.</div>
+
+<h2>2. What we did</h2>
+<h3>2.1 The whole pipeline in one picture</h3>
+<svg viewBox="0 0 720 170" width="100%" role="img" aria-label="Pipeline diagram">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888"/></marker></defs>
+<g font-size="11">
+<rect x="5" y="55" width="105" height="58" rx="8" fill="#eaf2fd" stroke="#257de0"/><text x="57" y="79" text-anchor="middle" font-weight="bold">OpenAlex</text><text x="57" y="96" text-anchor="middle" font-size="9.5">6,000 old papers</text>
+<rect x="130" y="55" width="120" height="58" rx="8" fill="#efebfc" stroke="#6a4ce2"/><text x="190" y="79" text-anchor="middle" font-weight="bold">Beauty score B</text><text x="190" y="96" text-anchor="middle" font-size="9.5">Ke et al. 2015 → 100</text>
+<rect x="270" y="55" width="95" height="58" rx="8" fill="#fff" stroke="#191919"/><text x="317" y="79" text-anchor="middle" font-weight="bold">SHA-256</text><text x="317" y="96" text-anchor="middle" font-size="9.5">lock</text>
+<rect x="390" y="8" width="150" height="54" rx="8" fill="#e3f6f1" stroke="#00b894"/><text x="465" y="30" text-anchor="middle" font-weight="bold">21 development</text><text x="465" y="47" text-anchor="middle" font-size="9.5">exploratory run (done)</text>
+<rect x="390" y="106" width="150" height="54" rx="8" fill="#eaf2fd" stroke="#257de0"/><text x="465" y="128" text-anchor="middle" font-weight="bold">79 confirmatory</text><text x="465" y="145" text-anchor="middle" font-size="9.5">locked (78 after D20)</text>
+<rect x="565" y="8" width="150" height="54" rx="8" fill="#fdeee6" stroke="#f47230"/><text x="640" y="30" text-anchor="middle" font-weight="bold">Freeze + OSF</text><text x="640" y="47" text-anchor="middle" font-size="9.5">28 files hashed</text>
+<rect x="565" y="106" width="150" height="54" rx="8" fill="#e3f6f1" stroke="#00b894"/><text x="640" y="128" text-anchor="middle" font-weight="bold">Confirmatory run</text><text x="640" y="145" text-anchor="middle" font-size="9.5">only after registration</text>
+</g>
+<g stroke="#888" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M110 84 H128"/><path d="M250 84 H268"/><path d="M365 75 L388 40"/><path d="M365 93 L388 128"/><path d="M540 35 H563"/><path d="M640 62 V104"/><path d="M540 133 H563"/>
+</g></svg>
+
+<div class="plain"><b>In plain words:</b> We hide one famous late-bloomer paper among 1,000 old papers, describe the problems scientists had just before it became famous, and see whether the tool picks it out.</div>
+<h3>2.2 The back-test: could the engine have found it early?</h3>
+<p>For each sleeping beauty that woke in year <i>Y</i>, the "waking field" is the most common OpenAlex topic among papers citing it in years <i>Y</i> to <i>Y</i>+3. From that field we take up to 20 abstracts published in <i>Y</i>-1 that do <b>not</b> cite the sleeping beauty, and the engine model writes the field's open problems from them alone, naming no solutions. The sleeping beauty is then hidden among 999 decoys (same field, published within 3 years of it) and ranked by five methods on the same candidate set:</p>
+<table><tr><th>Method</th><th>What it does</th></tr>
+<tr><td>Random</td><td>Seeded random order (the luck baseline: 10 in 1,000 = 1%)</td></tr>
+<tr><td>Keyword (BM25)</td><td>Word-overlap search</td></tr>
+<tr><td>Meaning (dense)</td><td>Embedding similarity, BAAI/bge-small-en-v1.5, run locally</td></tr>
+<tr><td>Hybrid search</td><td>Reciprocal-rank fusion of keyword and meaning search (k = 60)</td></tr>
+<tr><td><b>Wake-up Engine</b></td><td>Hybrid search, then the top 50 re-read and scored 0-10 by the engine model (qwen/qwen3.8-27b)</td></tr></table>
+<p>A <b>hit</b> is the true sleeping beauty ranked in the top 10 of 1,000. Every paper the models see is anonymised (author names, eponyms, years, DOIs, URLs, IDs and "et al." removed; venue never shown).</p>
+
+<h3>2.3 The forward test: what could it wake today?</h3>
+<p>For each open problem, the engine searches OpenAlex for papers published before 1990 with 25 or fewer citations ("forgotten"), re-ranks them, and its top 5 are mixed with 5 random papers from the same search pool and 5 random forgotten pre-1990 papers. Three judges, none from the engine's model family (openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b), rate each paper alone and blind on applicability and novelty (1-5).</p>
+
+<h3>2.4 Safeguards built in</h3>
+<div class="box aqua"><ul>
+<li><b>Lock:</b> a SHA-256 rule on the OpenAlex ID decides development vs confirmatory; the exploratory run only touched development items and 4 practice problems.</li>
+<li><b>Known-answer gate:</b> each model must rank real sleeping beauties above decoys (AUC above 0.5, permutation p below 0.05) and must not give over 95% identical scores.</li>
+<li><b>Recognition probe and disguised text:</b> tests whether the model is remembering a famous paper rather than reasoning.</li>
+<li><b>Leak scan and 11 self-checks:</b> every prompt is scanned for clues; key numbers are recomputed a second way.</li>
+<li><b>Fingerprints:</b> every prompt, reply and output file carries a SHA-256 hash; the 28 study files are frozen in one bundle hash.</li>
+</ul></div>
+
+<h2 class="o pb">3. Exploratory results (development data only)</h2>
+<div class="plain"><b>In plain words:</b> On the 21 practice papers, the tool found 8 in its top 10, far above luck (1%). Plain search found the same 8 overall, so on this small sample the AI reading did not add extra finds, though it ranked papers higher on average.</div>
+<div class="stats">
+<div class="stat" style="background:var(--blue)"><b>8/21</b><span>engine top-10 hits</span></div>
+<div class="stat" style="background:var(--aqua)"><b>8/21</b><span>hybrid search hits</span></div>
+<div class="stat" style="background:var(--orange)"><b>1%</b><span>chance</span></div>
+<div class="stat" style="background:var(--violet)"><b>4/4</b><span>models passed gate</span></div>
+<div class="stat" style="background:#3a3a3a"><b>$0</b><span>total cost</span></div>
+</div>
+
+<figure><img src="data:image/png;base64,{{fig1}}" alt="Hit at 10 by method"><figcaption><b>Figure 1.</b> Share of the 21 development sleeping beauties placed in the top 10 of 1,000 candidates, by method. Dashed line: chance (1%). Engine vs chance: exact one-sided p = 1.8 × 10<sup>-11</sup>; engine vs hybrid search: 1 item each way, exact McNemar p = 0.75.</figcaption></figure>
+
+<figure><img src="data:image/png;base64,{{fig2}}" alt="MRR by method"><figcaption><b>Figure 2.</b> Mean reciprocal rank (bootstrap 95% CI: engine 0.106-0.427; hybrid 0.069-0.353). The engine moved hidden papers higher on average (hit@1: 4/21 vs 3/21) but did not add top-10 hits.</figcaption></figure>
+
+<h3>3.1 The 8 papers the engine found</h3>
+<table><tr><th>Engine rank</th><th>Hybrid rank</th><th>Paper (title as in OpenAlex)</th><th class="num">Published</th><th class="num">Woke</th><th>Field</th></tr>
+<tr><td class="num">1</td><td class="num">1</td><td>The Deformation and Ageing of Mild Steel: III Discussion of Results</td><td class="num">1951</td><td class="num">2000</td><td>Engineering</td></tr>
+<tr><td class="num">1</td><td class="num">1</td><td>On the Notions of Causality and Complementarity</td><td class="num">1948</td><td class="num">2018</td><td>Physics and Astronomy</td></tr>
+<tr><td class="num">1</td><td class="num">1</td><td>Precessional torques as the cause of geomagnetism</td><td class="num">1963</td><td class="num">2015</td><td>Biochem., Genetics, Mol. Biol.</td></tr>
+<tr><td class="num">1</td><td class="num">4</td><td>A Spectrophotometric Study of Reflection of Light from Leaf Surfaces</td><td class="num">1929</td><td class="num">2016</td><td>Environmental Science</td></tr>
+<tr><td class="num">3</td><td class="num">14</td><td>Kinetics of Adsorption on Carbon from Solution</td><td class="num">1963</td><td class="num">2004</td><td>Environmental Science</td></tr>
+<tr><td class="num">3</td><td class="num">4</td><td>A Theoretical Field-Analysis of Automobile-Driving</td><td class="num">1938</td><td class="num">1996</td><td>Psychology</td></tr>
+<tr><td class="num">4</td><td class="num">5</td><td>Alexander Pope, The Poetry of Allusion.</td><td class="num">1961</td><td class="num">2009</td><td>Arts and Humanities</td></tr>
+<tr><td class="num">7</td><td class="num">9</td><td>IX. A determination of the deflection of light by the sun's gravitational field… (1919 eclipse)</td><td class="num">1920</td><td class="num">2006</td><td>Physics and Astronomy</td></tr></table>
+<p class="small">The engine's one extra hit ("Kinetics of Adsorption on Carbon from Solution", hybrid rank 14 → engine rank 3) is offset by one item hybrid search found and the engine did not (rank 8 → 12). All 8 engine hits were flagged as "recognised" by the probe.</p>
+
+<div class="box orange"><h4>The honest catch: recognition or reasoning?</h4>
+<p style="margin:0">The engine model recognised 14 of 21 development papers (it also falsely "recognised" 21% of decoys). All 8 engine hits were recognised; 0 of 7 unrecognised papers were hit. But hybrid search, which has no memory, shows the same split (7 of its 8 hits were recognised papers), and rewriting the texts in other words did not hurt the engine (mean rank 4.67 vs 4.44, Wilcoxon p = 0.51). So recognised papers may simply be easier to match. The confirmatory study tests this directly with preregistered secondary test S1 (engine hits on unrecognised papers only).</p></div>
+
+<figure><img src="data:image/png;base64,{{fig3}}" alt="Forward ratings"><figcaption><b>Figure 3.</b> Forward test on 4 practice problems (resistant <i>H. pylori</i>, drug-resistant typhoid, <i>Pseudomonas</i> in cystic fibrosis, replacing growth-promoting antibiotics in farming), 20 papers per group. Engine vs same-pool random: difference 0.92, stratified permutation p = 0.0001 (10,000 permutations, smallest possible p). Hits: 4/20 vs 0/20 (Fisher p = 0.053). Judge agreement: applicability alpha = 0.559 (above the preregistered 0.40 bar); novelty alpha = 0.217.</figcaption></figure>
+
+<h3>3.2 The 4 practice-problem leads rated as hits</h3>
+<table><tr><th>Practice problem</th><th>Paper (title as in OpenAlex)</th><th class="num">Year</th><th class="num">Citations</th></tr>
+<tr><td>Pseudomonas in cystic fibrosis</td><td>Mucoid and pigmentation characters can be suppressed by non-anti-Pseudomonas aeruginosa antibiotics in cystic fibrosis: a report of promising preliminary results.</td><td class="num">1988</td><td class="num">2</td></tr>
+<tr><td>Pseudomonas in cystic fibrosis</td><td>Effects of subminimal inhibitory concentrations of antibiotics on the adherence of Pseudomonas aeruginosa to tracheobronchial mucin</td><td class="num">1987</td><td class="num">21</td></tr>
+<tr><td>Pseudomonas in cystic fibrosis</td><td>In vitro assessment of combined antibiotic and mucolytic treatment for Pseudomonas aeruginosa infection in cystic fibrosis.</td><td class="num">1983</td><td class="num">16</td></tr>
+<tr><td>Replacing growth-promoting antibiotics</td><td>Lactobacillus acidophilus fed as a probiotic in the rearing of purchased calves</td><td class="num">1988</td><td class="num">2</td></tr></table>
+<p class="small">A "hit" here means median applicability at least 4, at least 2 judges at 4 or more, median novelty at least 3, and 25 or fewer citations. AI judges are not domain experts: these are leads for experts to check, not rediscoveries.</p>
+
+<figure><img src="data:image/png;base64,{{fig4}}" alt="Gate AUC"><figcaption><b>Figure 4.</b> Known-answer gate: the share of within-item pairs in which a model scored the real sleeping beauty above a decoy (AUC). All four models passed (p below 0.05 for each). ALLaM had 12.7% unparseable replies (17 of 21 items usable), still above the 10-item minimum.</figcaption></figure>
+
+<h2>4. What is preregistered and still to come</h2>
+<div class="plain"><b>In plain words:</b> Before seeing the real test data, we wrote down exactly what counts as success and how we will test it, and made it public with a date stamp. That way nobody can move the goalposts later.</div>
+<table><tr><th>Hypothesis</th><th>Test</th><th>Role</th></tr>
+<tr><td><b>H1a</b> Engine hit@10 above chance (10/N per item)</td><td>Exact one-sided Poisson-binomial</td><td>Co-primary (Holm with H1b)</td></tr>
+<tr><td><b>H1b</b> Engine hit@10 above hybrid search, same items</td><td>Exact one-sided McNemar</td><td>Co-primary</td></tr>
+<tr><td><b>H2</b> Engine picks rated more applicable than same-pool random</td><td>Stratified permutation (10,000)</td><td>Primary, forward (Holm with H3)</td></tr>
+<tr><td><b>H3</b> Engine picks above global random old papers</td><td>Stratified permutation</td><td>Secondary</td></tr>
+<tr><td><b>H4</b> Engine above BM25 alone and dense alone</td><td>Exact McNemar</td><td>Secondary</td></tr>
+<tr><td><b>S1</b> Engine hit@10 above chance on unrecognised papers</td><td>Exact one-sided binomial</td><td>Secondary (D18)</td></tr></table>
+<p>The confirmatory back-test uses the 78 remaining locked sleeping beauties (at least 50 usable required). With n = 50 the minimum detectable hit rate at 80% power is 8.4%; with n = 80 it is 5.3%. The forward test covers 20 preregistered antibiotic-resistance problems (300 papers, 900 ratings). Alpha is 0.05, one-sided. A non-significant result will be read against the minimum detectable effect and called inconclusive where underpowered.</p>
+
+<h2 class="v">5. Transparency: two disclosed incidents</h2>
+<div class="plain"><b>In plain words:</b> Two small mistakes happened while preparing the registration. Both are reported in full, neither changed the plan, and one affected paper was removed from the test to keep it clean.</div>
+<div class="box violet"><p style="margin:0">On 2026-11-27, after the first freeze and before registration, a faulty test started the confirmatory command twice. Both starts were stopped after 120 seconds while still on confirmatory item 1 of 79 (OpenAlex W1993374508): 1 need summary and re-rank scores for 29 decoys were requested. The sleeping beauty itself was not scored, no result was computed, and no reply was read. The author excluded that item (decision D20), the test was fixed, both partial runs are kept unchanged as evidence, and the study was re-frozen at 2026-11-27T15:13:50Z.</p><p style="margin:6px 0 0">Separately, a script error emptied two supporting copies of the form answers (OSF_form_answers.md and its PDF) before upload, so they are archived empty in the registration (ISSUES I22). The registration's answer boxes are complete and are the official record. A disclosure update was filed on OSF, and the full, correct copies are in the code repository and in the open file deposit (https://doi.org/10.17605/OSF.IO/QN7F3). No frozen file was affected.</p></div>
+
+<h2 class="g">6. Limitations</h2>
+<div class="plain"><b>In plain words:</b> The AI may have read about these papers during training, the practice sample is small, and AI judges are not experts. So any find is a lead for scientists to check.</div>
+<ul>
+<li><b>Hindsight:</b> today's models were trained on text written after these papers woke up, so a positive back-test is an upper bound.</li>
+<li><b>Small exploratory sample:</b> 21 papers and 4 practice problems; wide confidence intervals.</li>
+<li><b>Judges are AI, not experts:</b> forward-test hits are leads, not confirmed rediscoveries. Two of three judges share the gpt-oss family, which may inflate agreement.</li>
+<li><b>Data coverage:</b> OpenAlex has sparse abstracts for old papers; patents and scanned archives are not included in version 0.2.0.</li>
+<li><b>Hosted models can change:</b> the language models were called through a free hosted API that publishes no weight hashes, so a model could change or be retired. Every reply is cached with its SHA-256 (exact replay at no cost), a drift check re-asks recorded calls, and a retired model would be a reported deviation.</li>
+</ul>
+
+<h2>7. Availability and integrity</h2>
+<table>
+<tr><td style="width:34%"><b>OSF preregistration</b></td><td>https://osf.io/h948r/ · DOI 10.17605/OSF.IO/H948R (registered 2026-11-27 15:36 UTC)</td></tr>
+<tr><td><b>All files, unzipped</b></td><td>https://osf.io/qn7f3/ · DOI 10.17605/OSF.IO/QN7F3: code, configs, OpenAlex data cache, every run with logs and results, reports, release zips and preregistration copies (2,734 files, each listed with its SHA-256 in MANIFEST_SHA256.txt; checked as a public visitor on 2026-12-10)</td></tr>
+<tr><td><b>Code</b></td><td>https://github.com/keyur140/wakeup-engine (MIT code; CC BY 4.0 data and reports; OpenAlex CC0)</td></tr>
+<tr><td><b>Freeze bundle SHA-256</b></td><td><code>508bdc28f784e952aabe07a1e628b24bfa6c2f4695e94a103f6e7761313b9a18</code> (28 files, 2026-11-27T15:13:50Z)</td></tr>
+<tr><td><b>Exploratory run</b></td><td><code>20261120T194454Z_explore_23274f</code>, manifest SHA-256 <code>11a60c777e92cd0f4a1cfb6d4ffb88fb52fa99f784602394de76cf6366270775</code>; 11/11 self-checks; 2,583 cached AI replies match their stored hashes</td></tr>
+<tr><td><b>Reproduce</b></td><td>Step-by-step guide in REPRODUCE.md (exact commands, models, seed 20261026, temperature 0, expected outputs). Quick check: <code>python run.py verify runs/20261120T194454Z_explore_23274f</code> (re-run 2026-12-10: all files verified, 11/11 checks pass)</td></tr>
+</table>
+
+<h2 class="v">Declarations</h2>
+<p><b>Author contributions.</b> KEYUR SHAILESHKUMAR PATEL conceived the study, made every design decision (DECISIONS.md D1-D20), and takes full responsibility for the work.</p>
+<p><b>AI-use statement.</b> Code and draft text were prepared with help from an AI assistant (Claude, Anthropic) under the author's direction. All design decisions, hypotheses and hit criteria were chosen by the author.</p>
+<p><b>Data and code availability.</b> All data, code, run outputs and reports are openly available at https://doi.org/10.17605/OSF.IO/QN7F3 and https://github.com/keyur140/wakeup-engine. The study uses public OpenAlex metadata only.</p>
+<p><b>Funding.</b> None. The study used only free data and free model tiers ($0).</p>
+<p><b>Competing interests.</b> The author declares no competing interests.</p>
+<p><b>Ethics.</b> No human participants, no human raters and no personal data; public bibliographic metadata only.</p>
+
+<h2 class="g">Glossary</h2>
+<dl class="gl">
+<dt>Sleeping beauty</dt><dd>A paper that received few citations for many years and then suddenly became heavily cited.</dd>
+<dt>Beauty coefficient (B)</dt><dd>Ke et al.'s (2015) score for how long and how deeply a paper "slept" before waking; higher means a stronger sleeping beauty.</dd>
+<dt>Awakening year</dt><dd>The year a sleeping beauty's citations started to take off.</dd>
+<dt>Decoy</dt><dd>An ordinary paper from the same field and era, mixed in so that finding the real paper is hard.</dd>
+<dt>Hit@10</dt><dd>The real paper appears in the top 10 of the 1,000 ranked candidates.</dd>
+<dt>MRR (mean reciprocal rank)</dt><dd>The average of 1 divided by the real paper's rank; 1.0 means always first.</dd>
+<dt>BM25 / dense / hybrid search</dt><dd>Word-overlap search, meaning-based (embedding) search, and a fusion of the two.</dd>
+<dt>Known-answer gate</dt><dd>A test every AI model must pass first: it has to score real sleeping beauties above decoys.</dd>
+<dt>AUC</dt><dd>The share of real-vs-decoy pairs where the real paper scores higher; 0.5 is a coin flip.</dd>
+<dt>Krippendorff's alpha</dt><dd>How much the judges agree, beyond chance; 1 is perfect agreement.</dd>
+<dt>Development / confirmatory split</dt><dd>The 20% of papers used to try things out versus the 80% kept locked for the real test.</dd>
+<dt>Freeze / SHA-256</dt><dd>A digital fingerprint of every study file; any later change to a file changes its fingerprint.</dd>
+<dt>Preregistration</dt><dd>A public, time-stamped plan written before the real data are analysed.</dd>
+</dl>
+<h2>References</h2>
+<div class="ref">
+<p>Ke, Q., Ferrara, E., Radicchi, F., and Flammini, A. (2015). Defining and identifying Sleeping Beauties in science. <i>PNAS</i>, 112(24), 7426-7431. https://doi.org/10.1073/pnas.1424329112</p>
+<p>Li, X., Ma, X., and Feng, Y. (2024). Early identification of breakthrough research from sleeping beauties using machine learning. <i>Journal of Informetrics</i>, 18(2).</p>
+<p>Chaleplioglou, A., et al. (2026). Awakening Sleeping Beauties from articles on mRNA vaccines against COVID-19. <i>Scientometrics</i>, 131, 1707-1730. https://doi.org/10.1007/s11192-026-05598-x</p>
+<p>Murray, C. J. L., et al. (2022). Global burden of bacterial antimicrobial resistance in 2019. <i>The Lancet</i>, 399(10325), 629-655.</p>
+<p>Krippendorff, K. (2011). Computing Krippendorff's alpha-reliability. University of Pennsylvania.</p>
+<p>Priem, J., Piwowar, H., and Orr, R. (2022). OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts. arXiv:2205.01833.</p>
+</div>
+</body></html>
