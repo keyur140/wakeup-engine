@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2A600,50:F47230,100:6C5CE7&height=150&section=header&text=Wake-up%20Engine&fontColor=ffffff&fontSize=44&desc=Finding%20forgotten%20science%20that%20already%20solves%20today%27s%20problems&descSize=15&descAlignY=72" alt="Wake-up Engine" width="100%"/>
+</p>
+
 # Wake-up Engine
 
 **Finding forgotten science that already solves today's problems.**
