@@ -17,6 +17,9 @@ ORCID: https://orcid.org/0009-0008-5261-043X
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/code-MIT-lightgrey)
 ![data](https://img.shields.io/badge/data%20%26%20reports-CC%20BY%204.0-lightgrey)
+[![Zenodo DOI](https://zenodo.org/badge/1474599710.svg)](https://zenodo.org/badge/latestdoi/1474599710)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/wakeup-engine/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/wakeup-engine)
+[![tests](https://github.com/keyur140/wakeup-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/wakeup-engine/actions/workflows/tests.yml)
 
 ---
 
