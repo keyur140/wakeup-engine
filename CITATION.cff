@@ -25,3 +25,6 @@ identifiers:
   - type: doi
     value: "10.17605/OSF.IO/QN7F3"
     description: "OSF deposit of all study files (code, data, runs, reports)"
+  - type: doi
+    value: "10.5281/zenodo.25073846"
+    description: "Zenodo archive of the software (GitHub release v0.2.0)"
