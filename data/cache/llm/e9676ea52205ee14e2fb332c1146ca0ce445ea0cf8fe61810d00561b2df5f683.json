@@ -1,0 +1,1 @@
+{"request_sha256": "e9676ea52205ee14e2fb332c1146ca0ce445ea0cf8fe61810d00561b2df5f683", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-14T05:22:41Z", "response": "{\n\"recognized\": true,\n\"title\": \"Sub-Poissonian photon statistics in resonance fluorescence\",\n\"first_author\": \"Mandel\",\n\"year\": 1983\n}"}

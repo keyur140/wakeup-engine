@@ -1,0 +1,1 @@
+{"request_sha256": "7556e7ff8171f102537d94e4ead1641804ca68d9b18232e3c9b13e69f4f60222", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-14T05:22:39Z", "response": "{\n\"recognized\": true,\n\"title\": \"Orthogonality Catastrophe Due to Local Electron Interaction\",\n\"first_author\": \"Fukuyama\",\n\"year\": 1971\n}"}
