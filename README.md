@@ -278,6 +278,7 @@ Conducted independently; not an official Brunel University London project.
 
 OSF preregistration: https://doi.org/10.17605/OSF.IO/H948R
 All study files (OSF deposit): https://doi.org/10.17605/OSF.IO/QN7F3
+Software archive (Zenodo, release v0.2.0): https://doi.org/10.5281/zenodo.25073846
 
 Machine-readable citation: `CITATION.cff`.
 
