@@ -1,0 +1,95 @@
+# Wake-up Engine: the one-time CONFIRMATORY run (preregistration https://doi.org/10.17605/OSF.IO/H948R).
+# Author: KEYUR SHAILESHKUMAR PATEL · ORCID https://orcid.org/0009-0008-5261-043X
+# Conducted independently; not an official Brunel University London project.
+#
+# The free model tier has daily limits, so the run cannot finish in one job. This workflow runs it in pieces:
+# each job resumes from the saved AI replies on the `confirm-run` branch, works for up to about 5 hours,
+# and saves its progress back to that branch. When the run completes it writes confirm_attempts/CONFIRM_DONE
+# and every later job stops at once. The study code refuses to run unless the files match the freeze.
+# Needs one repository secret: GROQ_API_KEY (optional: OPENALEX_API_KEY).
+name: confirmatory-run
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: confirmatory-run
+  cancel-in-progress: false
+
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write   # saves progress to the confirm-run branch only
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: confirm-run
+      - name: Stop if the run is already complete or the key is missing
+        id: gate
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          if [ -f confirm_attempts/CONFIRM_DONE ]; then
+            echo "The confirmatory run is already complete. Nothing to do."
+            echo "go=no" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ -z "$GROQ_API_KEY" ]; then
+            echo "::error::Repository secret GROQ_API_KEY is not set. Add it under Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          echo "go=yes" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.gate.outputs.go == 'yes'
+        with:
+          python-version: "3.13"
+      - name: Install the exact versions used in the exploratory run
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          pip install -r requirements.lock
+          pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install sentence-transformers==6.3.0
+      - name: Check the files match the freeze
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          python -c "from wakeup.runlog import check_against_freeze as c; r=c(); print(r['status'], r['freeze_bundle_sha256']); raise SystemExit(0 if r['status']=='MATCHES_FREEZE' else 1)"
+      - name: Confirmatory run (resumes from saved replies)
+        if: steps.gate.outputs.go == 'yes'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          WAKEUP_EMBED_CACHE: "1"
+          WAKEUP_LLM_MAX_RETRIES: "1000"
+        run: |
+          mkdir -p confirm_attempts
+          log="confirm_attempts/attempt_github_${GITHUB_RUN_NUMBER}.log"
+          set +e
+          timeout --signal=INT --kill-after=120 300m python run.py confirm > "$log" 2>&1
+          rc=$?
+          set -e
+          echo "exit code $rc" >> "$log"
+          grep -E "INFO \| \[[0-9]+/[0-9]+\]" "$log" | tail -1 || true
+          if [ "$rc" -eq 0 ]; then
+            date -u +"COMPLETED %FT%TZ in GitHub job ${GITHUB_RUN_NUMBER}" > confirm_attempts/CONFIRM_DONE
+            last=$(ls -d runs/*_confirm_* | sort | tail -1)
+            python run.py verify "$last" > confirm_attempts/verify_final.log 2>&1 || echo "verify exit $?" >> confirm_attempts/verify_final.log
+          elif [ "$rc" -eq 3 ]; then
+            echo "::error::The study code refused to run (see the attempt log)."
+          else
+            echo "This piece ended before the run was complete (exit $rc). The next job continues from here."
+          fi
+      - name: Save progress to the confirm-run branch
+        if: always() && steps.gate.outputs.go == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/cache runs confirm_attempts
+          git diff --cached --quiet && { echo "No new progress to save."; exit 0; }
+          git commit -q -m "Confirmatory run: progress after GitHub job ${GITHUB_RUN_NUMBER}"
+          git push origin HEAD:confirm-run
