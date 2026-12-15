@@ -1,0 +1,1 @@
+{"request_sha256": "7cb8f7ce555413bee4339ba263c21d589f35fb7b0b8819775c9b316c6678a26e", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-14T21:49:44Z", "response": "{\n\"recognized\": true,\n\"title\": \"Maxima of long-period variables\",\n\"first_author\": \"Wright\",\n\"year\": 1905\n}"}

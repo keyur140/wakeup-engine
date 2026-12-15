@@ -1,0 +1,1 @@
+{"request_sha256": "3e17f39be92c40df3e33d24201cd8969674c1625c5748b44222e9d0fa556775c", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-14T21:38:07Z", "response": "{\n\"recognized\": true,\n\"title\": \"Two Views of Soul: Aristotle and Descartes\",\n\"first_author\": \"Barnes\",\n\"year\": 1982\n}"}
