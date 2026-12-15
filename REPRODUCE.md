@@ -51,6 +51,7 @@ pip install -r requirements.lock
 
 # Check this copy of the code is untouched
 python tools/make_manifest.py --check        # every file against MANIFEST_SHA256.txt
+python tools/make_benchmarks.py --check      # BENCHMARKS.md against the saved result files
 
 # Offline, no keys needed
 python run.py selftest
@@ -74,4 +75,4 @@ Results of these checks on 2026-12-10: verify gave "All files verified." with C1
 
 ## 6. Keeping this page up to date
 
-After any change to the repository, run `python tools/make_manifest.py` and commit the new `MANIFEST_SHA256.txt` with the change.
+After any new result, run `python tools/make_benchmarks.py`. After any change to the repository, run `python tools/make_manifest.py` and commit the new `MANIFEST_SHA256.txt` with the change.

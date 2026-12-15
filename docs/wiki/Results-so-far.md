@@ -20,3 +20,5 @@ The tool found 8 of the 21 hidden papers in its top 10, far above luck (1%). Pla
 | Self-checks | 11 of 11 passed |
 
 Charts: `docs/figures/` in the repository. Full report: `runs/WakeUpEngine_Full_Exploratory_Report_2026-11-20.pdf`.
+
+All benchmark tables with every baseline: `BENCHMARKS.md` in the repository (written from the result files by `tools/make_benchmarks.py`).
