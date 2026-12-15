@@ -4,8 +4,8 @@
 #
 # The free model tier has daily limits, so the run cannot finish in one job. This workflow runs it in pieces:
 # each job resumes from the saved AI replies on the `confirm-run` branch, works for up to about 5 hours,
-# and saves its progress back to that branch. When the run completes it writes confirm_attempts/CONFIRM_DONE
-# and every later job stops at once. The study code refuses to run unless the files match the freeze.
+# and saves its progress back to that branch, then starts the next piece itself (the 6-hourly schedule is
+# only a backup). When the run completes it writes confirm_attempts/CONFIRM_DONE and every later job stops. The study code refuses to run unless the files match the freeze.
 # Needs one repository secret: GROQ_API_KEY (optional: OPENALEX_API_KEY).
 name: confirmatory-run
 
@@ -27,6 +27,7 @@ jobs:
     timeout-minutes: 350
     permissions:
       contents: write   # saves progress to the confirm-run branch only
+      actions: write    # starts the next piece when this one ends
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -93,3 +94,14 @@ jobs:
           git diff --cached --quiet && { echo "No new progress to save."; exit 0; }
           git commit -q -m "Confirmatory run: progress after GitHub job ${GITHUB_RUN_NUMBER}"
           git push origin HEAD:confirm-run
+      - name: Start the next piece
+        if: always() && steps.gate.outputs.go == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f confirm_attempts/CONFIRM_DONE ]; then echo "Run complete; no next piece."; exit 0; fi
+          if grep -q "REFUSED" confirm_attempts/attempt_github_${GITHUB_RUN_NUMBER}.log 2>/dev/null; then
+            echo "The study code refused to run; not starting another piece."; exit 0
+          fi
+          gh workflow run confirm.yml --repo "$GITHUB_REPOSITORY" --ref main
+          echo "Next piece requested."
