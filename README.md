@@ -116,6 +116,8 @@ If the forward test finds strong leads, they point labs to old, cheap ideas agai
 If neither works, the open, preregistered null result shows where AI literature reading falls short.
 Details for every outcome: `docs/IMPACT.md`.
 
+📊 **Benchmarks:** [BENCHMARKS.md](BENCHMARKS.md) lists every measured number next to its baselines. It is written from the saved result files by `tools/make_benchmarks.py`, never by hand.
+
 📦 **Reproduce or verify this study:** [REPRODUCE.md](REPRODUCE.md) (exact commands, models, seeds, fingerprints) · [NOTICE.md](NOTICE.md) (licences and credits) · [MANIFEST_SHA256.txt](MANIFEST_SHA256.txt) (SHA-256 of every file)
 
 ## Quick start
