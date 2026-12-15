@@ -1,0 +1,1 @@
+{"request_sha256": "a8e373a46050b63b917a7c138622f48652b77b9a5ee737fe09ed677a9aa19468", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-15T10:50:24Z", "response": "{\n\"recognized\": true,\n\"title\": \"Blacks and Southern Poverty\",\n\"first_author\": \"Blalock\",\n\"year\": 1967\n}"}
