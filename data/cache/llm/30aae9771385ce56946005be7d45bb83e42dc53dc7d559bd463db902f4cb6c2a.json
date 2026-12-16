@@ -1,0 +1,1 @@
+{"request_sha256": "30aae9771385ce56946005be7d45bb83e42dc53dc7d559bd463db902f4cb6c2a", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-16T08:15:03Z", "response": "{\n\"recognized\": true,\n\"title\": \"The continuing misinterpretation of the standard error of measurement\",\n\"first_author\": \"Thompson\",\n\"year\": 2003\n}"}

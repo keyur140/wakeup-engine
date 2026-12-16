@@ -1,0 +1,1 @@
+{"request_sha256": "e8f5b0818c5302bf47fdd614c7819cc435d2f48a740bb843c044c0505a28a3ed", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-16T08:00:37Z", "response": "{\n\"recognized\": true,\n\"title\": \"Business Research Methods\",\n\"first_author\": \"Saunders\",\n\"year\": 2007\n}"}
