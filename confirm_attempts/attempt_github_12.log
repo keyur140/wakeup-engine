@@ -1,0 +1,40 @@
+2026-12-16T22:26:28 | INFO | Run 20261216T222628Z_confirm_1e9fc3 started (command=confirm, mock=False)
+2026-12-16T22:26:28 | INFO | Author: KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)
+2026-12-16T22:26:28 | INFO | Preregistration check: MATCHES_FREEZE
+2026-12-16T22:26:29 | INFO | Using the FROZEN sleeping-beauty sample (100 items)
+2026-12-16T22:26:29 | INFO | Split: 21 development, 79 confirmatory. This run processes the confirm part only (79 items).
+2026-12-16T22:26:29 | INFO | [1/79] SB W1993374508 (1928, woke 2018, B=8414.0)
+2026-12-16T22:26:29 | INFO |    excluded: excluded_before_registration (D20, ISSUES I21)
+2026-12-16T22:26:29 | INFO | [2/79] SB W2068903389 (1979, woke 2018, B=3645.5)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11704.10it/s]
+2026-12-16T22:26:36 | INFO |    ranks: {'random': 410, 'bm25': 822, 'dense': 110, 'hybrid': 216, 'engine': 216}
+2026-12-16T22:26:36 | INFO | [3/79] SB W2326695567 (1985, woke 2018, B=3148.2)
+2026-12-16T22:26:37 | INFO |    ranks: {'random': 629, 'bm25': 2, 'dense': 4, 'hybrid': 1, 'engine': 1}
+2026-12-16T22:26:37 | INFO | [4/79] SB W2005886497 (1905, woke 1998, B=2817.4)
+2026-12-16T22:26:37 | INFO |    ranks: {'random': 235, 'bm25': 427, 'dense': 115, 'hybrid': 216, 'engine': 216}
+2026-12-16T22:26:37 | INFO | [5/79] SB W2547462826 (1970, woke 2018, B=2764.4)
+2026-12-16T22:26:38 | INFO |    ranks: {'random': 179, 'bm25': 440, 'dense': 129, 'hybrid': 221, 'engine': 221}
+2026-12-16T22:26:38 | INFO | [6/79] SB W2972163492 (1976, woke 2004, B=2423.6)
+2026-12-16T22:26:38 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-16T22:41:02 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-16T22:55:29 | WARNING | paraphraser HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b; retry in 864s
+2026-12-16T23:09:53 | WARNING | paraphraser HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b; retry in 864s
+2026-12-16T23:24:17 | WARNING | paraphraser HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b; retry in 864s
+2026-12-16T23:38:41 | WARNING | paraphraser HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b; retry in 864s
+2026-12-16T23:53:05 | WARNING | paraphraser HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b; retry in 864s
+2026-12-17T00:07:32 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T00:21:56 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T00:36:20 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T00:50:44 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T01:05:08 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T01:19:33 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T01:33:57 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T01:48:21 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T02:02:45 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T02:17:09 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T02:31:33 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T02:45:57 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T03:00:22 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-17T03:14:46 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+exit code 137
