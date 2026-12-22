@@ -1,0 +1,1 @@
+{"request_sha256": "59fabe14bec00b79e7c7d7c2dacb733be9ab43ba7bb66498389e59288de3623e", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-22T11:18:55Z", "response": "{\n\"recognized\": true,\n\"title\": \"Body sway and vision\",\n\"first_author\": \"Lackner\",\n\"year\": 1966\n}"}
