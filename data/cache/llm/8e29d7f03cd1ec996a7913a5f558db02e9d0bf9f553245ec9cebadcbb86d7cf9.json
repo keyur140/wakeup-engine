@@ -1,0 +1,1 @@
+{"request_sha256": "8e29d7f03cd1ec996a7913a5f558db02e9d0bf9f553245ec9cebadcbb86d7cf9", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-23T09:30:35Z", "response": "{\n\"score\": 0,\n\"reason\": \"The candidate paper contains no title or abstract content, making it impossible to determine any relevance to the research need.\"\n}"}
