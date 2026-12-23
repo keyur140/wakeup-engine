@@ -1,0 +1,1 @@
+{"request_sha256": "c2d801ec93b9dce129b2bfe9dc64b12f61056590f79ae8f00fc2335534546aaf", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-23T14:46:21Z", "response": "{\n\"recognized\": true,\n\"title\": \"The Gang: A Study of 1,313 Gangs in Chicago\",\n\"first_author\": \"Thornberry\",\n\"year\": 1937\n}"}

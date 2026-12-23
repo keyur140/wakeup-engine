@@ -1,0 +1,1 @@
+{"request_sha256": "d79d6d9280682e6bde47457470c54e5667effa47ffd78cf5ca445b99d9d9f266", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-23T13:19:42Z", "response": "{\n\"score\": 0,\n\"reason\": \"The candidate paper's title and abstract are empty or corrupted, providing no information to evaluate its relevance to the research need.\"\n}"}
