@@ -1,0 +1,1 @@
+{"request_sha256": "a75a552c6aef4affc7ec0498ea4fd84b54d215f162ebe54f3cbf8ffea1af5508", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-24T23:32:54Z", "response": "{\n\"recognized\": true,\n\"title\": \"The Science of International Law: Its Task and Method\",\n\"first_author\": \"Borchard\",\n\"year\": 1907\n}"}
