@@ -1,0 +1,47 @@
+2026-12-24T08:55:26 | INFO | Run 20261224T085526Z_confirm_802616 started (command=confirm, mock=False)
+2026-12-24T08:55:26 | INFO | Author: KEYUR SHAILESHKUMAR PATEL (https://orcid.org/0009-0008-5261-043X)
+2026-12-24T08:55:26 | INFO | Preregistration check: MATCHES_FREEZE
+2026-12-24T08:55:27 | INFO | Using the FROZEN sleeping-beauty sample (100 items)
+2026-12-24T08:55:27 | INFO | Split: 21 development, 79 confirmatory. This run processes the confirm part only (79 items).
+2026-12-24T08:55:27 | INFO | [1/79] SB W1993374508 (1928, woke 2018, B=8414.0)
+2026-12-24T08:55:27 | INFO |    excluded: excluded_before_registration (D20, ISSUES I21)
+2026-12-24T08:55:27 | INFO | [2/79] SB W2068903389 (1979, woke 2018, B=3645.5)
+2026-12-24T08:55:35 | INFO |    ranks: {'random': 410, 'bm25': 822, 'dense': 110, 'hybrid': 216, 'engine': 216}
+2026-12-24T08:55:35 | INFO | [3/79] SB W2326695567 (1985, woke 2018, B=3148.2)
+2026-12-24T08:55:36 | INFO |    ranks: {'random': 629, 'bm25': 2, 'dense': 4, 'hybrid': 1, 'engine': 1}
+2026-12-24T08:55:36 | INFO | [4/79] SB W2005886497 (1905, woke 1998, B=2817.4)
+2026-12-24T08:55:36 | INFO |    ranks: {'random': 235, 'bm25': 427, 'dense': 115, 'hybrid': 216, 'engine': 216}
+2026-12-24T08:55:36 | INFO | [5/79] SB W2547462826 (1970, woke 2018, B=2764.4)
+2026-12-24T08:55:37 | INFO |    ranks: {'random': 179, 'bm25': 440, 'dense': 129, 'hybrid': 221, 'engine': 221}
+2026-12-24T08:55:37 | INFO | [6/79] SB W2972163492 (1976, woke 2004, B=2423.6)
+2026-12-24T08:55:37 | INFO |    ranks: {'random': 265, 'bm25': 5, 'dense': 39, 'hybrid': 8, 'engine': 9}
+2026-12-24T08:55:37 | INFO | [7/79] SB W2028489780 (1946, woke 1991, B=1888.1)
+2026-12-24T08:55:38 | INFO |    ranks: {'random': 420, 'bm25': 87, 'dense': 13, 'hybrid': 22, 'engine': 24}
+2026-12-24T08:55:38 | INFO | [8/79] SB W1965766684 (1919, woke 2002, B=1841.6)
+2026-12-24T08:55:38 | INFO |    ranks: {'random': 173, 'bm25': 201, 'dense': 23, 'hybrid': 37, 'engine': 37}
+2026-12-24T08:55:38 | INFO | [9/79] SB W1549804395 (1927, woke 2006, B=1662.6)
+2026-12-24T08:55:39 | INFO |    ranks: {'random': 745, 'bm25': 55, 'dense': 15, 'hybrid': 15, 'engine': 1}
+2026-12-24T08:55:39 | INFO | [10/79] SB W1971937094 (1977, woke 2003, B=1576.7)
+2026-12-24T08:55:40 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T09:10:06 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T09:24:33 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T09:38:59 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T09:53:26 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T10:07:52 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T10:22:17 | INFO |    ranks: {'random': 645, 'bm25': 147, 'dense': 14, 'hybrid': 23, 'engine': 7}
+2026-12-24T10:22:17 | INFO | [11/79] SB W2312785037 (1908, woke 2011, B=1485.0)
+2026-12-24T10:22:19 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T10:38:08 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T10:52:35 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T11:07:01 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T11:21:28 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T11:35:54 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T11:50:21 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T12:04:47 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T12:19:14 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T12:33:40 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T12:48:07 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T13:02:33 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T13:17:00 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T13:31:27 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s
+2026-12-24T13:45:53 | WARNING | engine HTTP 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` i; retry in 864s

@@ -1,0 +1,1 @@
+{"request_sha256": "60adf27698cf9f020900246e3f3ec00cdd7bda3583a4a4c53df9473210e7dfff", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-24T09:38:57Z", "response": "{\n\"recognized\": true,\n\"title\": \"A set of measures of centrality based on betweenness\",\n\"first_author\": \"Freeman\",\n\"year\": 1977\n}"}

@@ -1,0 +1,1 @@
+{"request_sha256": "2f08fd13d190290a34d820ce5a4a3fb7556e7df82540ba9eac4457b5846f0b45", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-24T10:22:17Z", "response": "{\n\"recognized\": true,\n\"title\": \"A new hierarchy of Korteweg-de Vries equations\",\n\"first_author\": \"Miura\",\n\"year\": 1976\n}"}
