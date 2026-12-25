@@ -1,0 +1,1 @@
+{"request_sha256": "35f3047ec7b919853dfda7b9de8317db54fdd55edfeb7b0a559c900e0898cc7a", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-25T19:09:12Z", "response": "{\n\"recognized\": true,\n\"title\": \"Leakage from Electrified Metal Plates and Points placed above and below Uninsulated Flames\",\n\"first_author\": \"Wilson\",\n\"year\": 1909\n}"}
