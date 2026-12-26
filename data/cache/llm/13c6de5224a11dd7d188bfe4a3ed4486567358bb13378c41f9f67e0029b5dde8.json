@@ -1,0 +1,1 @@
+{"request_sha256": "13c6de5224a11dd7d188bfe4a3ed4486567358bb13378c41f9f67e0029b5dde8", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-26T14:16:33Z", "response": "{\n\"recognized\": true,\n\"title\": \"Some Defects of Clinical Thermometers\",\n\"first_author\": \"Bradford\",\n\"year\": 1923\n}"}
