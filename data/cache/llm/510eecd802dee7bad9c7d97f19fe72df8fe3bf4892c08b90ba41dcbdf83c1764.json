@@ -1,0 +1,1 @@
+{"request_sha256": "510eecd802dee7bad9c7d97f19fe72df8fe3bf4892c08b90ba41dcbdf83c1764", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-27T17:31:17Z", "response": "{\n\"recognized\": true,\n\"title\": \"The Immunochemistry of Peptidoglycan\",\n\"first_author\": \"Leive\",\n\"year\": 1964\n}"}
