@@ -1,0 +1,1 @@
+{"request_sha256": "5d2711a8c03e0a242a1dae80667fe647348cbcffa86a07b4472dbfc2d7199fe5", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-27T17:04:31Z", "response": "{\n\"recognized\": true,\n\"title\": \"A Four-Degree-of-Freedom Lumped Parameter Model of the Seated Human Body\",\n\"first_author\": \"Pierce\",\n\"year\": 1968\n}"}
