@@ -1,0 +1,1 @@
+{"request_sha256": "c3f04d64c796e7ac0b64f5e7db70c166fcc031c372c906de479d9205a6ae23d8", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-28T07:39:12Z", "response": "{\n\"recognized\": true,\n\"title\": \"VII. The spectrum of Cygni\",\n\"first_author\": \"Eddington\",\n\"year\": 1926\n}"}
