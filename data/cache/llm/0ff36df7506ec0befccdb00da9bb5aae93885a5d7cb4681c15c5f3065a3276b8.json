@@ -1,0 +1,1 @@
+{"request_sha256": "0ff36df7506ec0befccdb00da9bb5aae93885a5d7cb4681c15c5f3065a3276b8", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-29T15:56:03Z", "response": "{\n\"recognized\": true,\n\"title\": \"A comparative study of the effects of drugs on the arousal system of the brain\",\n\"first_author\": \"Krnjevic\",\n\"year\": 1962\n}"}
