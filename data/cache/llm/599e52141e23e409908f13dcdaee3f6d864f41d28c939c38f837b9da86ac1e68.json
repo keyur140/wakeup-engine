@@ -1,0 +1,1 @@
+{"request_sha256": "599e52141e23e409908f13dcdaee3f6d864f41d28c939c38f837b9da86ac1e68", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-30T06:02:32Z", "response": "{\n\"recognized\": true,\n\"title\": \"Studies on the interaction between prealbumin, retinol-binding protein, and vitamin A\",\n\"first_author\": \"Berg\",\n\"year\": 1981\n}"}

@@ -1,0 +1,1 @@
+{"request_sha256": "dfd4aa049b35a5ef0a1e0183df31d22e4012984c750e359161abd76d2c4f325f", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-30T05:48:06Z", "response": "{\n\"recognized\": true,\n\"title\": \"Metabolic disturbance of KK mice in overt diabetes\",\n\"first_author\": \"Kawakami\",\n\"year\": 1974\n}"}
