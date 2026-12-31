@@ -1,0 +1,1 @@
+{"request_sha256": "4bc85876b43de7936dc28caf8e4dc4f1ded53e05991ee92492e87f182206a6d3", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-31T18:53:11Z", "response": "{\n\"recognized\": true,\n\"title\": \"Hawaiian Swell, Deep, and Arch, and Subsidence of the Hawaiian Islands\",\n\"first_author\": \"Murray\",\n\"year\": 1950\n}"}
