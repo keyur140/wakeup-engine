@@ -1,0 +1,1 @@
+{"request_sha256": "c5cfb976d6d6df5e3264b3526768aedab06670f49e2403439deeadd570e72d7e", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2026-12-30T23:59:53Z", "response": "{\n\"recognized\": true,\n\"title\": \"Economic Duress: An Essay in Perspective\",\n\"first_author\": \"Atiyah\",\n\"year\": 1979\n}"}
