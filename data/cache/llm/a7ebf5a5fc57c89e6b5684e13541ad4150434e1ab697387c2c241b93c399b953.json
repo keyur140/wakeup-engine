@@ -1,0 +1,1 @@
+{"request_sha256": "a7ebf5a5fc57c89e6b5684e13541ad4150434e1ab697387c2c241b93c399b953", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2027-01-01T09:28:14Z", "response": "{\n\"recognized\": false,\n\"title\": null,\n\"first_author\": null,\n\"year\": null\n}"}

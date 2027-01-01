@@ -1,0 +1,1 @@
+{"request_sha256": "1bec9092418b38f37b26570380844f2daa3dc87bf65566c613da243fea458f7e", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2027-01-01T09:13:48Z", "response": "{\n\"recognized\": true,\n\"title\": \"Impressions made by bubbles, rain-drops, and other agencies\",\n\"first_author\": \"Keller\",\n\"year\": 1932\n}"}
