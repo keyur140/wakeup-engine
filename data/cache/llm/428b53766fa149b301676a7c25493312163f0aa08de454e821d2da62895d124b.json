@@ -1,0 +1,1 @@
+{"request_sha256": "428b53766fa149b301676a7c25493312163f0aa08de454e821d2da62895d124b", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2027-01-01T14:15:14Z", "response": "{\"score\": 0, \"reason\": \"The candidate paper is a photograph of hippos and is completely unrelated to forensic anthropology, skeletal analysis, or DNA identification.\"}"}
