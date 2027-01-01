@@ -1,0 +1,1 @@
+{"request_sha256": "0655a59b2d04f2483ab17108ae45119a8dc22348e7df36d27bc940631e44b277", "provider": "groq", "model": "qwen/qwen3.8-27b", "retrieved_utc": "2027-01-01T22:24:04Z", "response": "{\n\"recognized\": true,\n\"title\": \"Age changes in the pubic bone\",\n\"first_author\": \"Todd\",\n\"year\": 1920\n}"}
