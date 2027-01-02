@@ -1,0 +1,1 @@
+{"request_sha256": "fc1487c3274bb83b575c860f2d17a0d29f362af91cdeef553eff89fb50d5d182", "provider": "groq", "model": "openai/gpt-oss-120b", "retrieved_utc": "2027-01-02T02:13:47Z", "response": "{\n  \"text\": \"\"\n}"}
